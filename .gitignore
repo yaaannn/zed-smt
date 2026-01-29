@@ -1,0 +1,5 @@
+*.wasm
+grammars/
+target/
+.DS_Store
+*.smt2

@@ -1,0 +1,10 @@
+id = "smtlib2"
+name = "SMT-LIB2"
+schema_version = 1
+version = "0.0.1"
+authors = ["yaaannn"]
+description = "SMTLIB2 language support."
+
+[grammars.smtlib2]
+repository = "https://github.com/Halbaroth/tree-sitter-smtlib2"
+commit = "abb78252a5e8b9974e18187a62a40474a583827a"

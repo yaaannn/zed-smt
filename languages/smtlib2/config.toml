@@ -1,0 +1,7 @@
+name = "SMT-LIB2"
+grammar = "smtlib2"
+path_suffixes = ["smt2", "smtlib2", "smt"]
+line_comments = [";"]
+brackets = [
+    { start = "(", end = ")", close = true, newline = false }
+]
