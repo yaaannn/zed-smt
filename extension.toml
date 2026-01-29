@@ -4,6 +4,7 @@ schema_version = 1
 version = "0.0.1"
 authors = ["yaaannn"]
 description = "SMTLIB2 language support."
+repository = "https://github.com/yaaannn/zed-smt"
 
 [grammars.smtlib2]
 repository = "https://github.com/Halbaroth/tree-sitter-smtlib2"
